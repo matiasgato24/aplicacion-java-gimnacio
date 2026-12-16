@@ -378,7 +378,7 @@ public class MainController {
                 throw new IllegalArgumentException(
                         "El código debe tener el formato MEM-0000.");
             }
-
+            // ojo con esta parte (O ) (O )
             if (fechaInicio.getValue() == null
                     || fechaTermino.getValue() == null
                     || fechaTermino.getValue().isBefore(fechaInicio.getValue())) {
