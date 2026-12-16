@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<!-- Ventana raíz; su controlador es MainController. -->
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.java.gimnacio.controller.MainController"
+            stylesheets="@styles.css">
+
+    <!-- Encabezado y controles de búsqueda/filtro. -->
+    <top>
+        <VBox spacing="12" styleClass="header">
+            <Label text="ACTIVAFIT" styleClass="titulo"/>
+            <Label text="Sistema de gestión de membresías"
+                   styleClass="subtitulo"/>
+
+            <HBox spacing="10">
+                <TextField fx:id="txtBuscar"
+                           promptText="Buscar por código o socio..."
+                           HBox.hgrow="ALWAYS"/>
+
+                <ComboBox fx:id="cmbFiltroTipo"
+                          prefWidth="150"
+                          promptText="Tipo"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <!-- Área principal: botones CRUD, tabla y resumen. -->
+    <center>
+        <VBox spacing="15" styleClass="contenido">
+
+            <HBox spacing="10">
+                <Button text="+ Nueva membresía"
+                        onAction="#nuevoMembresia"
+                        styleClass="boton-principal"/>
+
+                <Button text="Editar"
+                        onAction="#editarMembresia"/>
+
+                <Button text="Eliminar"
+                        onAction="#eliminarMembresia"
+                        styleClass="boton-eliminar"/>
+
+                <Button text="Avanzar estado"
+                        onAction="#avanzarEstado"/>
+            </HBox>
+
+            <TableView fx:id="tablaMembresias"
+                       VBox.vgrow="ALWAYS">
+
+                <columns>
+                    <TableColumn fx:id="colCodigo"
+                                 text="Código"
+                                 prefWidth="120"/>
+
+                    <TableColumn fx:id="colTipo"
+                                 text="Tipo"
+                                 prefWidth="120"/>
+
+                    <TableColumn fx:id="colSocio"
+                                 text="Socio"
+                                 prefWidth="200"/>
+
+                    <TableColumn fx:id="colEstado"
+                                 text="Estado"
+                                 prefWidth="130"/>
+
+                    <TableColumn fx:id="colValor"
+                                 text="Valor mensual"
+                                 prefWidth="150"/>
+                </columns>
+
+            </TableView>
+
+            <HBox spacing="30" styleClass="resumen">
+                <Label fx:id="lblCantidad"
+                       text="Membresías: 0"/>
+
+                <Label fx:id="lblTotal"
+                       text="Valor mensual total: $0"/>
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

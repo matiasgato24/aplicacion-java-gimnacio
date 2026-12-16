@@ -1,0 +1,67 @@
+/* Estilos generales de toda la aplicación. */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f1f5f9;
+}
+
+/* Encabezado superior de Activafit. */
+.header {
+    -fx-background-color: #123c35;
+    -fx-padding: 25;
+}
+
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.subtitulo {
+    -fx-font-size: 14px;
+    -fx-text-fill: #c7e5dc;
+}
+
+.contenido {
+    -fx-padding: 20;
+}
+
+/* Estilo base de botones; clases específicas debajo. */
+.button {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #1e293b;
+    -fx-font-weight: bold;
+    -fx-padding: 10 16;
+    -fx-background-radius: 6;
+}
+
+.boton-principal {
+    -fx-background-color: #16845e;
+    -fx-text-fill: white;
+}
+
+.boton-eliminar {
+    -fx-background-color: #dc4444;
+    -fx-text-fill: white;
+}
+
+/* Tabla central de membresías. */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d8e2e8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #dcebe5;
+}
+
+.resumen {
+    -fx-background-color: white;
+    -fx-padding: 18;
+    -fx-background-radius: 6;
+}
+
+.resumen .label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #123c35;
+}
