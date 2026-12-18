@@ -320,7 +320,7 @@ public class MainController {
             tipo.setValue("Básica");
             franja.setValue("Mañana");
             dias.setValue(2);
-            txtCodigo.setPromptText("MEM-0000");
+            txtCodigo.setPromptText("MEM-pene");
         } else {
             txtCodigo.setText(existente.getCodigo());
             txtCodigo.setDisable(true);
