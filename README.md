@@ -1,6 +1,6 @@
 # aplicacion-java-gimnacio
 
-Comando SQL
+instrucciones SQL (hay un db.sql)
 
 -- ==========================================
 -- BASE DE DATOS ACTIVAFIT
